@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Veloura Perfumes</title>
+
+    <style>
+    body {
+        margin: 0;
+        font-family: Georgia, serif;
+        background-color: #f4fbf8; /* ice white */
+    }
+
+    /* HEADER */
+    header {
+        background: linear-gradient(to right, #0f3d2e, #145c43); /* emerald */
+        color: #e8f8f5; /* ice white text */
+        text-align: center;
+        padding: 25px;
+    }
+
+    header img {
+        width: 90px;
+    }
+
+    /* NAVBAR */
+    nav {
+        background-color: #0f3d2e;
+        padding: 12px;
+        text-align: center;
+    }
+
+    nav a {
+        color: #e8f8f5;
+        margin: 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #a8e6cf; /* light mint hover */
+    }
+
+    /* CONTENT */
+    .container {
+        padding: 25px;
+    }
+
+    h2 {
+        color: #145c43;
+        border-bottom: 2px solid #0f3d2e;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+    /* PRODUCTS */
+    .products {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        background: #ffffff;
+        width: 260px;
+        margin: 15px;
+        padding: 15px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+        border: 2px solid #145c43;
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 0px 15px #145c43;
+    }
+
+    /* IMAGES */
+    .card img {
+        width: 100%;
+        height: auto;
+        max-height: 220px;
+        object-fit: contain;
+        border-radius: 10px;
+        background-color: #ffffff;
+    }
+
+    /* PRICE */
+    .price {
+        color: #0f3d2e;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    /* FOOTER */
+    footer {
+        background-color: #0f3d2e;
+        color: #e8f8f5;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .logo-box {
+    width: 120px;
+    height: 120px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, #145c43, #0f3d2e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #e8f8f5;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.3);
+}
+
+.logo-box img {
+    width: 70%;
+    height: auto;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    
+    <!-- LOGO SHAPE -->
+    <div class="logo-box">
+        <img src="logo.png" alt="Logo">
+    </div>
+
+    <h1>Veloura Perfumes</h1>
+    <p>Luxury Fragrance Collection</p>
+
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h2>Introduction to E-Business</h2>
+    <p>
+        E-business refers to buying and selling goods through the internet. 
+        Veloura Perfumes is an online platform that offers premium fragrances 
+        allowing customers to shop easily from anywhere.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>
+        To become a globally recognized luxury perfume brand known for quality and elegance.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+        To provide high-quality, long-lasting perfumes at affordable prices 
+        while ensuring customer satisfaction.
+    </p>
+
+    <h2>Our Perfume Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="Citrus fragrances.png">
+            <h3>Citrus Fresh</h3>
+            <p>A refreshing blend of lemon and orange notes for vibrant energy.</p>
+            <p class="price">₹899</p>
+        </div>
+
+        <div class="card">
+            <img src="floral.png">
+            <h3>Floral Bloom</h3>
+            <p>A delicate mix of rose and jasmine for a romantic feel.</p>
+            <p class="price">₹999</p>
+        </div>
+
+        <div class="card">
+            <img src="musk perfume.png">
+            <h3>Pure Musk</h3>
+            <p>Warm, sensual musk fragrance with long-lasting elegance.</p>
+            <p class="price">₹1299</p>
+        </div>
+
+        <div class="card">
+            <img src="Luxurious oriental perfumes and spices.png">
+            <h3>Royal Oud</h3>
+            <p>Rich oriental scent with exotic oud and spices.</p>
+            <p class="price">₹1599</p>
+        </div>
+
+        <div class="card">
+            <img src="vanila.png">
+            <h3>Vanilla Dream</h3>
+            <p>Sweet creamy vanilla aroma for a warm experience.</p>
+            <p class="price">₹1099</p>
+        </div>
+
+        <div class="card">
+            <img src="woody.png">
+            <h3>Woody Sandal</h3>
+            <p>Earthy sandalwood fragrance with a calming effect.</p>
+            <p class="price">₹1199</p>
+        </div>
+
+
+<div class="card">
+            <img src="berry.png">
+            <h3>Berry Blast</h3>
+            <p>Fruity berry fragrance for a youthful vibe.</p>
+            <p class="price">₹949</p>
+        </div>
+
+        <div class="card">
+            <img src="ocean.png">
+            <h3>Ocean Breeze</h3>
+            <p>Fresh aquatic scent inspired by ocean waves.</p>
+            <p class="price">₹899</p>
+        </div>
+
+        <div class="card">
+            <img src="amber.png">
+            <h3>Amber Night</h3>
+            <p>Deep warm amber fragrance for elegant evenings.</p>
+            <p class="price">₹1399</p>
+        </div>
+
+        <div class="card">
+            <img src="lavender.png">
+            <h3>Lavender Calm</h3>
+            <p>Relaxing lavender scent for peace and freshness.</p>
+            <p class="price">₹999</p>
+        </div>
+
+    </div>
+
+    <h2>Contact Us</h2>
+    <p>Email: veloura@email.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: Kerala, India</p>
+
+</div>
+
+<footer>
+    <p>©️ 2026 Veloura Perfumes</p>
+</footer>
+
+</body>
+</html>
